@@ -21,11 +21,11 @@
     </header>
     <main>
       <h2>Nadji me na drustvenim mrezama</h2>
-
-      <a href="https://www.instagram.com/vilma_sunjic/">Instagram</a>
-      <a href="https://github.com/vilma-ss">GitHub</a>
-      <a href="www.linkedin.com/in/vilma-sunjic">LinkedIn</a>
-
+      <ul>
+        <li><a href="https://www.instagram.com/vilma_sunjic/">Instagram</a></li>
+        <li><a href="https://github.com/vilma-ss">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/vilma-sunjic">LinkedIn</a></li>
+      </ul>
       <form>
         <fieldset>
           <legend>Licni podaci</legend>
@@ -39,13 +39,15 @@
         <fieldset>
           <legend>Razlog obracanja</legend>
 
-          <select>
+          <select id="razlogObracanja" name="razlogObracanja">
             <option value="praksa">Praksa</option>
             <option value="posao">Posao</option>
             <option value="projekat">Projekat</option>
             <option value="drugo">Drugo</option>
           </select>
         </fieldset>
+        <textarea rows="10">Poruka</textarea>
+        <button type="submit">Posalji</button>
       </form>
     </main>
     <footer>
