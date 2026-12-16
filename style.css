@@ -107,7 +107,7 @@ button:focus {
 .galerija {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 5px;
+  gap: 15px;
 }
 
 /* adekvatna velicina slika u galeriji*/
@@ -120,5 +120,5 @@ button:focus {
   background-color: var(--kartica);
   padding: 10px;
   border-radius: 10px;
-  /* margin: 5px; */
+  margin: 5px;
 }
