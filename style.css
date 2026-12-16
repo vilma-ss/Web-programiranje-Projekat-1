@@ -50,7 +50,7 @@ footer {
   background-color: var(--kartica);
 }
 
-/*lista u navigaciji: kako se linkovi ponasaju */
+/*lista u navigaciji: kako se linkovi ponasaju skupa */
 nav ul {
   list-style: none;
   padding: 0;
@@ -59,4 +59,11 @@ nav ul {
   align-items: center;
   justify-content: center;
   gap: 10px;
+}
+
+/*sami linkovi pojedinacno unutar navigacije*/
+nav a {
+  text-decoration: none;
+  color: var(--tekst);
+  padding: 5px;
 }
