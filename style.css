@@ -168,11 +168,14 @@ iframe {
 }
 
 table {
-  font-size: 0.9rem;
+  font-size: 0.85rem;
 }
 
 th,
 td {
   padding: 6px;
   border-bottom: 2px solid var(--akcent);
+}
+th {
+  background-color: var(--kartica);
 }
