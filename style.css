@@ -74,5 +74,5 @@ nav a {
 /* oznaka trenutne stranice: razlikovanje od ostalih linkova */
 .trenutna {
   font-weight: bold;
-  border-bottom: var(--tekst);
+  border-bottom: 2px solid var(--tekst);
 }
