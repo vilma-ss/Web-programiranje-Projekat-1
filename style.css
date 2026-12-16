@@ -12,7 +12,7 @@
   --tekst: #3e3434; /* tamno smeđa, običan tekst */
 }
 
-/* body element */
+/* body element, roditelj za header i main */
 body {
   background-color: var(--pozadina);
   color: var(--tekst);
@@ -24,12 +24,15 @@ body {
   min-height: 100vh;
 }
 
+/*header element*/
 header {
   display: flex;
   align-items: center;
   justify-content: space-between;
   padding: 16px 24px;
 }
+
+/*main element*/
 main {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
