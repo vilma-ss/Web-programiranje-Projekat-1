@@ -106,11 +106,19 @@ button:focus {
 /*layout za galeriju*/
 .galerija {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 5px;
 }
 
 /* adekvatna velicina slika u galeriji*/
 .galerija img {
   width: 100%;
+}
+
+/*svaka slika postaje kartica*/
+.galerija figure {
+  background-color: var(--kartica);
+  padding: 10px;
+  border-radius: 10px;
+  /* margin: 5px; */
 }
