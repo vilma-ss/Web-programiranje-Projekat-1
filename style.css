@@ -162,28 +162,35 @@ iframe {
   flex-wrap: wrap;
 }
 
+/*tekst ostaje pored slike*/
 .index-tekst {
   flex: 1;
   min-width: 200px;
 }
 
+/*smanjena slova radi manjeg prozora*/
 table {
   font-size: 0.85rem;
 }
 
+/*razmaci u tabeli, boja za ukras*/
 th,
 td {
   padding: 6px;
   border-bottom: 2px solid var(--akcent);
 }
+
+/*naslovi u tabeli istaknuti bojom*/
 th {
   background-color: var(--kartica);
 }
 
+/*labela svakog inputa zauzima svoj red*/
 form label {
   display: block;
 }
 
+/*inputi lijepo fomatirani*/
 form textarea,
 form input,
 form select {
@@ -192,9 +199,9 @@ form select {
   margin-bottom: 4px;
 }
 
+/* visina i dizajn dugmeta*/
 form button {
-  display: flex;
+  display: block;
   min-height: 44px;
-  align-items: center;
   background-color: var(--akcent);
 }
