@@ -77,12 +77,28 @@ nav a {
   border-bottom: 2px solid var(--tekst);
 }
 
-/* stanje hover nad linkovima navigacije*/
-nav a:hover {
+/* stanje hover nad linkovima */
+a:hover {
   color: var(--naslov);
 }
 
-/*stanje focus nad linkovima navgacije */
-nav a:focus {
+/*stanje focus nad linkovima  */
+a:focus {
+  outline: 2px solid var(--akcent);
+}
+
+/* stanje hover nad poljima forme i dugmetom */
+input:hover,
+select:hover,
+textarea:hover,
+button:hover {
+  border-color: var(--akcent);
+}
+
+/* fokus nad poljima forme i dugmetom */
+input:focus,
+___,
+___,
+___ {
   outline: 2px solid var(--akcent);
 }
