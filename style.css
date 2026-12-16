@@ -84,5 +84,5 @@ nav a:hover {
 
 /*stanje focus nad linkovima navgacije */
 nav a:focus {
-  outline: var(--akcent);
+  outline: 2px solid var(--akcent);
 }
