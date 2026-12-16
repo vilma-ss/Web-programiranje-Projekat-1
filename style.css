@@ -70,3 +70,9 @@ nav a {
   align-items: center;
   min-height: 44px;
 }
+
+/* oznaka trenutne stranice: razlikovanje od ostalih linkova */
+.trenutna {
+  font-weight: bold;
+  border-bottom: var(--tekst);
+}
