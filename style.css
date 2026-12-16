@@ -155,5 +155,12 @@ iframe {
 /*uredjivanje index pocetnog dijela*/
 .o-meni {
   display: flex;
-  gap: 20 px;
+  gap: 20px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.index-tekst {
+  flex: 1;
+  min-width: 200px;
 }
