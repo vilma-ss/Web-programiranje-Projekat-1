@@ -135,3 +135,8 @@ article {
 article:nth-child(odd) {
   border-left: 4px solid var(--naslov);
 }
+
+/* embedded mapa*/
+iframe {
+  max-width: 90%;
+}
