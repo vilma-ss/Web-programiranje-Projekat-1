@@ -1,0 +1,20 @@
+/* pravilo za cijele fajlove, da velicine ostanu onolike kolike pisu */
+* {
+  box-sizing: border-box;
+}
+
+/* varijable boja na korijenskom elementu, tj na root */
+:root {
+  --pozadina: #cae4db; /* mint, pozadina stranice */
+  --kartica: #cdc7be; /* bez, kartice galerije i bloga */
+  --akcent: #87a7b3; /* plava, dugmad, linije, trenutna stranica */
+  --naslov: #766161; /* smeđa, naslovi i hover */
+  --tekst: #3e3434; /* tamno smeđa, običan tekst */
+}
+
+/* body element */
+body {
+  background-color: var(--pozadina);
+  color: var(--tekst);
+  font-family: system-ui, sans-serif;
+}
