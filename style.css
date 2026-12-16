@@ -138,5 +138,9 @@ article:nth-child(odd) {
 
 /* embedded mapa*/
 iframe {
-  max-width: 90%;
+  max-width: 100%;
+}
+
+/*selektor sa dvije klase bez razmaka - istaknuta kartica u galeriji*/
+.galerija.istaknuta {
 }
