@@ -97,8 +97,14 @@ button:hover {
 
 /* fokus nad poljima forme i dugmetom */
 input:focus,
-___,
-___,
-___ {
+select:focus,
+textarea:focus,
+button:focus {
   outline: 2px solid var(--akcent);
+}
+
+/*layout za galeriju*/
+.galerija {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
 }
