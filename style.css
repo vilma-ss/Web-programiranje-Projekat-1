@@ -76,3 +76,13 @@ nav a {
   font-weight: bold;
   border-bottom: 2px solid var(--tekst);
 }
+
+/* stanje hover nad linkovima navigacije*/
+nav a:hover {
+  color: var(--naslov);
+}
+
+/*stanje focus nad linkovima navgacije */
+nav a:focus {
+  outline: var(--akcent);
+}
