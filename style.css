@@ -19,8 +19,23 @@ body {
   font-family: system-ui, sans-serif;
   font-size: 1rem;
   line-height: 1.6;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-height: 100vh;
 }
 
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+}
+main {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  padding: 24px;
+}
 /* boja za naslove h1 i h2 */
 h1,
 h2 {
