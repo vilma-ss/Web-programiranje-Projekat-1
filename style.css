@@ -31,6 +31,7 @@ header {
   align-items: center;
   justify-content: space-between;
   padding: 16px 24px;
+  flex-wrap: wrap;
 }
 
 /*main element*/
@@ -59,6 +60,7 @@ nav ul {
   align-items: center;
   justify-content: center;
   gap: 10px;
+  flex-wrap: wrap;
 }
 
 /*sami linkovi pojedinacno unutar navigacije*/
