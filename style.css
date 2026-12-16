@@ -123,9 +123,15 @@ button:focus {
   margin: 5px;
 }
 
+/*objave na blogu kao kartice*/
 article {
   background-color: var(--kartica);
   padding: 10px;
   border-radius: 10px;
   margin-bottom: 10px;
+}
+
+/*svaka neparna blog objava izgleda drugacije, selektor po redoslijedu*/
+article:nth-child(odd) {
+  border-left: 4px solid var(--naslov);
 }
