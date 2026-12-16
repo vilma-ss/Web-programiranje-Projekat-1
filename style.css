@@ -145,3 +145,15 @@ iframe {
 .kartica.istaknuta {
   border: 4px solid var(--akcent);
 }
+
+/*sredjena portret slika na indexu*/
+.pocetna-slika {
+  max-width: 200px;
+  border-radius: 50px;
+}
+
+/*uredjivanje index pocetnog dijela*/
+.o-meni {
+  display: flex;
+  gap: 20 px;
+}
