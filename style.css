@@ -123,7 +123,7 @@ button:focus {
   margin: 5px;
 }
 
-.blog article {
+article {
   background-color: var(--kartica);
   padding: 10px;
   border-radius: 10px;
