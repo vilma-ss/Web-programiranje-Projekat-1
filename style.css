@@ -41,9 +41,6 @@ header {
   box-shadow: 0px 2px 8px var(--sjena);
   gap: 20px;
 }
-.tekst-header {
-  margin: 5px;
-}
 
 /* --- NASLOVI --- */
 header h1 {
@@ -267,6 +264,7 @@ form button {
   background-color: var(--akcent);
   border-radius: 10px;
   font: inherit;
+  border: 2px solid var(--naslov);
 }
 
 fieldset {
@@ -313,10 +311,18 @@ iframe {
 .trailer {
   border-radius: 20px;
   width: 100%;
+  height: auto;
   max-width: 800px;
   aspect-ratio: 16/9;
   border: none;
   margin: 10px auto;
+}
+
+.mapa {
+  height: auto;
+  width: 100%;
+  max-width: 800px;
+  aspect-ratio: 4/3;
 }
 
 /* --- MEDIA UPIT ZA VECE EKRANE --- */
