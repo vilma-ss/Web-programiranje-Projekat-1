@@ -40,7 +40,7 @@ header {
 main {
   padding: 20px;
   margin: 0 auto;
-  max-width: 1000px;
+  max-width: 1200px;
   width: 100%;
 }
 
@@ -60,6 +60,11 @@ footer {
   text-align: center;
   padding: 10px;
   background-color: var(--kartica);
+}
+
+/*manji razmaci izmedju pasusa u footeru, da footer bude nizi*/
+footer p {
+  margin: 4px 0;
 }
 
 /*lista u navigaciji: kako se linkovi ponasaju skupa */
@@ -162,11 +167,12 @@ article:nth-child(odd) {
   border-left: 4px solid var(--naslov);
 }
 
-/* ugradjeni sadrzaj*/
+/* ugradjeni sadrzaj: mapa na kontaktu i traileri na blogu*/
 iframe {
   max-width: 100%;
   display: block;
   margin: 0 auto;
+  border: none;
 }
 
 /*centriran naslov za mapu*/
@@ -221,14 +227,19 @@ thead th {
   background-color: var(--akcent);
 }
 
-/*labela svakog inputa zauzima svoj red*/
-form label {
-  display: block;
-}
-
 /*boja reda tabele se mijenja po parnosti*/
 tbody tr:nth-child(even) {
   background-color: var(--kartica);
+}
+
+/*opis tabele malo odmaknut od same tabele*/
+caption {
+  padding-bottom: 10px;
+}
+
+/*labela svakog inputa zauzima svoj red*/
+form label {
+  display: block;
 }
 
 /*inputi formatirani*/
@@ -240,7 +251,14 @@ form select {
   margin-bottom: 4px;
   font: inherit;
   border-radius: 10px;
-  padding: 5px;
+  padding: 8px;
+  border: 1px solid var(--naslov);
+  background-color: var(--pozadina);
+}
+
+/*poruka se moze razvlaciti samo u visinu, ne u sirinu*/
+form textarea {
+  resize: vertical;
 }
 
 /* visina i dizajn dugmeta*/
@@ -292,10 +310,17 @@ fieldset {
   border: 1px solid var(--naslov);
 }
 
-/*5. dodatak: traileri filmova*/
+/*hover nad CV dugmetom: zamijene se boje, da tekst ostane vidljiv*/
+.preuzimanje:hover {
+  background-color: var(--kartica);
+  color: var(--naslov);
+}
+
+/*traileri filmova na blogu*/
 .trailer {
   border-radius: 20px;
   width: 100%;
   aspect-ratio: 16/9;
   border: none;
+  margin: 20px auto;
 }
