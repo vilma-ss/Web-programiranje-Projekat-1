@@ -266,7 +266,7 @@ fieldset {
   text-align: center;
 }
 
-.mreze {
+.mreze-lista {
   list-style: none;
   padding: 0;
   display: flex;
@@ -274,6 +274,12 @@ fieldset {
   flex-wrap: wrap;
 }
 
+.mreze {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
 .naslov-kontakt {
   font-size: 1.5rem;
 }
