@@ -5,19 +5,18 @@
 
 /* varijable boja na korijenskom elementu, tj na root */
 :root {
-  --pozadina: #cae4db; /* mint, pozadina stranice */
-  --kartica: #cdc7be; /* bez, kartice galerije i bloga */
-  --akcent: #87a7b3; /* plava, dugmad, linije, trenutna stranica */
-  --naslov: #766161; /* smeđa, naslovi i hover */
-  --tekst: #3e3434; /* tamno smeđa, običan tekst */
-  --sjena: #3e343473; /* za dodatak box-shadow*/
+  --pozadina: #f6f3fb;
+  --kartica: #e6def3;
+  --akcent: #9b87c9;
+  --naslov: #4b3a78;
+  --tekst: #2e2838;
+  --sjena: #2e283873;
 }
-
 /* body element, roditelj za header, main i footer*/
 body {
   background-color: var(--pozadina);
   color: var(--tekst);
-  font-family: system-ui, sans-serif;
+  font-family: "Nunito", system-ui, sans-serif;
   font-size: 1rem;
   line-height: 1.6;
   display: grid;
@@ -33,11 +32,14 @@ header {
   justify-content: space-between;
   padding: 16px 24px;
   flex-wrap: wrap;
+  background-color: var(--kartica);
 }
 
 /*main element*/
 main {
   padding: 20px;
+  margin: 0 auto;
+  max-width: 1000px;
 }
 /* boja za naslove h1 i h2 */
 h1,
@@ -53,7 +55,8 @@ footer {
 }
 
 /*lista u navigaciji: kako se linkovi ponasaju skupa */
-nav ul {
+nav ul,
+footer ul {
   list-style: none;
   padding: 0;
   margin: 0;
@@ -116,6 +119,8 @@ button:focus {
 /* adekvatna velicina slika u galeriji*/
 .galerija img {
   width: 100%;
+  object-fit: contain;
+  aspect-ratio: 1/1;
 }
 
 /*svaka slika postaje kartica*/
@@ -124,6 +129,10 @@ button:focus {
   padding: 10px;
   border-radius: 10px;
   margin: 5px;
+}
+
+.kartica h2 {
+  font-size: 1.2rem;
 }
 
 /*objave na blogu kao kartice*/
