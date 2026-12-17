@@ -139,7 +139,7 @@ a:focus {
   aspect-ratio: 4/3;
 }
 
-.galerija figure {
+.kartica {
   background-color: var(--kartica);
   padding: 10px;
   border-radius: 10px;
@@ -283,7 +283,7 @@ fieldset {
 }
 
 /* --- PREUZMI CV NA INDEXU --- */
-.preuzimanje {
+.dugme {
   color: var(--tekst);
   background-color: var(--akcent);
   padding: 8px 16px;
@@ -295,7 +295,7 @@ fieldset {
   border: 1px solid var(--naslov);
 }
 
-.preuzimanje:hover {
+.dugme:hover {
   background-color: var(--kartica);
   color: var(--naslov);
 }
