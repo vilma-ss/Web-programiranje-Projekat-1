@@ -1,8 +1,12 @@
+/* --- PRAVILA NA NIVOU CIJELOG PORTFOLIA --- */
 * {
   box-sizing: border-box;
 }
+html {
+  scroll-behavior: smooth;
+}
 
-/* */
+/* boje u korijenskom elementu */
 :root {
   --pozadina: #f6f3fb;
   --kartica: #e6def3;
@@ -11,11 +15,8 @@
   --tekst: #2e2838;
   --sjena: #2e283873;
 }
-html {
-  scroll-behavior: smooth;
-}
 
-/* body element, roditelj za header, main i footer, raspored (mreza) cijele stranice */
+/* --- BODY DIO --- */
 body {
   background-color: var(--pozadina);
   color: var(--tekst);
@@ -28,7 +29,7 @@ body {
   margin: 0;
 }
 
-/*header element*/
+/* --- ZAGLAVLJE --- */
 header {
   display: flex;
   align-items: center;
@@ -40,23 +41,15 @@ header {
   box-shadow: 0px 2px 8px var(--sjena);
   gap: 20px;
 }
+.tekst-header {
+  margin: 5px;
+}
+
+/* --- NASLOVI --- */
 header h1 {
   font-size: 1.5rem;
   margin: 0;
 }
-
-.tekst-header {
-  margin: 5px;
-}
-/*main element*/
-main {
-  padding: 20px;
-  margin: 0 auto;
-  max-width: 1300px;
-  width: 100%;
-}
-
-/* boja za naslove h1 i h2 */
 h1,
 h2 {
   color: var(--naslov);
@@ -65,12 +58,15 @@ h2 {
   font-size: 1.25rem;
 }
 
-/*boja linkova opcenito*/
-a {
-  color: var(--naslov);
+/* --- GLAVNI DIO --- */
+main {
+  padding: 20px;
+  margin: 0 auto;
+  max-width: 1300px;
+  width: 100%;
 }
 
-/*footer dio*/
+/* --- FOOTER --- */
 footer {
   text-align: center;
   padding: 10px;
@@ -88,7 +84,7 @@ footer p {
   margin: 0;
 }
 
-/*lista u navigaciji: kako se linkovi ponasaju skupa */
+/* --- NAVIGACIJA I FOOTER LISTA I LINKOVI ---*/
 nav ul,
 footer ul {
   list-style: none;
@@ -101,7 +97,6 @@ footer ul {
   flex-wrap: wrap;
 }
 
-/*sami linkovi pojedinacno unutar navigacije*/
 nav a {
   text-decoration: none;
   color: var(--tekst);
@@ -117,53 +112,36 @@ nav a:hover {
   border-radius: 10px;
 }
 
-/* oznaka trenutne stranice: razlikovanje od ostalih linkova */
 .trenutna {
   border-radius: 10px;
   background-color: var(--akcent);
 }
 
-/* stanje hover nad linkovima */
+/* --- LINKOVI --- */
+a {
+  color: var(--naslov);
+}
 a:hover {
   color: var(--akcent);
 }
 
-/*stanje focus nad linkovima  */
 a:focus {
   outline: 2px solid var(--naslov);
 }
 
-/* stanje hover nad poljima forme i dugmetom */
-input:hover,
-select:hover,
-textarea:hover,
-button:hover {
-  border-color: var(--akcent);
-}
-
-/* fokus nad poljima forme i dugmetom */
-input:focus,
-select:focus,
-textarea:focus,
-button:focus {
-  outline: 2px solid var(--naslov);
-}
-
-/*layout za galeriju*/
+/* --- GALERIJA SLIKE I KARTICE --- */
 .galerija {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   gap: 15px;
 }
 
-/* adekvatna velicina slika u galeriji*/
 .galerija img {
   width: 100%;
   object-fit: contain;
   aspect-ratio: 4/3;
 }
 
-/*svaka slika postaje kartica*/
 .galerija figure {
   background-color: var(--kartica);
   padding: 10px;
@@ -173,18 +151,17 @@ button:focus {
     box-shadow 0.3s,
     transform 0.3s;
 }
-/*naslovi kartica u galeriji */
+
 .kartica h2 {
   font-size: 1.2rem;
 }
 
-/* datum na objavama bloga druge boje i manjeg fonta*/
+/* --- BLOG CLANCI */
 .datum {
   font-size: 0.8rem;
   color: var(--naslov);
 }
 
-/*objave na blogu kao kartice*/
 article {
   background-color: var(--kartica);
   padding: 20px;
@@ -192,7 +169,6 @@ article {
   margin-bottom: 30px;
 }
 
-/*svaka neparna blog objava izgleda drugacije, selektor po redoslijedu*/
 article:nth-child(odd) {
   border-left: 4px solid var(--naslov);
 }
@@ -201,27 +177,17 @@ article:last-child {
   margin-bottom: 0;
 }
 
-/* ugradjeni sadrzaj*/
-iframe {
-  max-width: 100%;
-  display: block;
-  margin: 0 auto;
-  border: 2px solid var(--akcent);
-}
-
-/*selektor sa dvije klase bez razmaka - istaknuta kartica u galeriji*/
 .kartica.istaknuta {
   border: 4px solid var(--akcent);
 }
 
-/*sredjena portret slika na indexu*/
+/* --- INDEX - POCETNI DIO --- */
 .pocetna-slika {
   max-width: 200px;
   border-radius: 50px;
   box-shadow: 0px 4px 12px var(--sjena);
 }
 
-/*uredjivanje index pocetnog dijela*/
 .o-meni {
   display: flex;
   gap: 20px;
@@ -230,25 +196,22 @@ iframe {
   justify-content: center;
 }
 
-/*tekst ostaje pored slike*/
 .index-tekst {
   flex: 1;
   min-width: 200px;
 }
 
-/*specifikacije tabele*/
+/* --- TABELA --- */
 table {
   font-size: 0.85rem;
   width: 100%;
   border-collapse: collapse;
 }
-/* razmak izmedju caption i tabele*/
 caption {
   padding-bottom: 10px;
   font-size: 1.2rem;
 }
 
-/*razmaci u tabeli, boja za ukras*/
 th,
 td {
   padding: 6px;
@@ -256,22 +219,31 @@ td {
   text-align: left;
 }
 
-/*naslovi u tabeli istaknuti bojom*/
 thead th {
   background-color: var(--akcent);
 }
-
-/*labela svakog inputa zauzima svoj red*/
-form label {
-  display: block;
-}
-
-/*boja reda tabele se mijenja po parnosti*/
 tbody tr:nth-child(even) {
   background-color: var(--kartica);
 }
 
-/*inputi formatirani*/
+/* --- FORMA I KONTAKT STRANICA --- */
+input:hover,
+select:hover,
+textarea:hover,
+button:hover {
+  border-color: var(--akcent);
+}
+
+input:focus,
+select:focus,
+textarea:focus,
+button:focus {
+  outline: 2px solid var(--naslov);
+}
+form label {
+  display: block;
+}
+
 form textarea,
 form input,
 form select {
@@ -284,7 +256,6 @@ form select {
   border: 2px solid var(--naslov);
 }
 
-/* visina i dizajn dugmeta*/
 form button {
   display: block;
   min-height: 44px;
@@ -293,7 +264,6 @@ form button {
   font: inherit;
 }
 
-/*cijeli fieldset formatiran*/
 fieldset {
   border: 1px solid var(--naslov);
   border-radius: 10px;
@@ -301,12 +271,10 @@ fieldset {
   background-color: var(--kartica);
 }
 
-/*velicina naslova na kontakt stranici*/
 .naslov-kontakt {
   font-size: 1.5rem;
 }
 
-/*prikaz linkova profila na kontakt stranici*/
 .mreze-lista {
   list-style: none;
   padding: 0;
@@ -315,14 +283,12 @@ fieldset {
   flex-wrap: wrap;
 }
 
-/* dodaci */
-/* 1. dodatak: hover nad karticama u galeriji */
 .kartica:hover {
   box-shadow: 0px 4px 12px var(--sjena);
   transform: translateY(-4px);
 }
 
-/*4. dodatak, download, stilski uradjen*/
+/* --- PREUZMI CV NA INDEXU --- */
 .preuzimanje {
   color: var(--tekst);
   background-color: var(--akcent);
@@ -335,13 +301,19 @@ fieldset {
   border: 1px solid var(--naslov);
 }
 
-/*boje pri hoveru nad preuzimanju*/
 .preuzimanje:hover {
   background-color: var(--kartica);
   color: var(--naslov);
 }
 
-/*5. dodatak: traileri filmova*/
+/* --- UGRADJENI ELEMENTI --- */
+iframe {
+  max-width: 100%;
+  display: block;
+  margin: 0 auto;
+  border: 2px solid var(--akcent);
+}
+
 .trailer {
   border-radius: 20px;
   width: 100%;
@@ -351,6 +323,7 @@ fieldset {
   margin: 10px auto;
 }
 
+/* --- MEDIA UPIT ZA VECE EKRANE --- */
 @media (min-width: 800px) {
   header {
     position: sticky;
