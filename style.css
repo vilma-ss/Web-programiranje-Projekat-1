@@ -40,7 +40,7 @@ header {
 main {
   padding: 20px;
   margin: 0 auto;
-  max-width: 1000px;
+  max-width: 1300px;
   width: 100%;
 }
 
@@ -152,9 +152,9 @@ button:focus {
 /*objave na blogu kao kartice*/
 article {
   background-color: var(--kartica);
-  padding: 10px;
+  padding: 20px;
   border-radius: 10px;
-  margin-bottom: 10px;
+  margin-bottom: 30px;
 }
 
 /*svaka neparna blog objava izgleda drugacije, selektor po redoslijedu*/
@@ -167,6 +167,7 @@ iframe {
   max-width: 100%;
   display: block;
   margin: 0 auto;
+  border: 2px solid var(--akcent);
 }
 
 /*centriran naslov za mapu*/
@@ -207,6 +208,11 @@ table {
   width: 100%;
   border-collapse: collapse;
 }
+/* razmak izmedju caption i tabele*/
+caption {
+  padding-bottom: 10px;
+  font-size: 1.2rem;
+}
 
 /*razmaci u tabeli, boja za ukras*/
 th,
@@ -240,7 +246,8 @@ form select {
   margin-bottom: 4px;
   font: inherit;
   border-radius: 10px;
-  padding: 5px;
+  padding: 10px;
+  border: 2px solid var(--naslov);
 }
 
 /* visina i dizajn dugmeta*/
@@ -257,6 +264,7 @@ fieldset {
   border: 1px solid var(--naslov);
   border-radius: 10px;
   margin-bottom: 20px;
+  background-color: var(--kartica);
 }
 
 /*velicina naslova na kontakt stranici*/
@@ -292,10 +300,17 @@ fieldset {
   border: 1px solid var(--naslov);
 }
 
+.preuzimanje:hover {
+  background-color: var(--kartica);
+  color: var(--naslov);
+}
+
 /*5. dodatak: traileri filmova*/
 .trailer {
   border-radius: 20px;
   width: 100%;
   aspect-ratio: 16/9;
   border: none;
+  margin: 10px auto;
+  align-items: center;
 }
