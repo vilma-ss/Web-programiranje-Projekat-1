@@ -162,7 +162,7 @@ article:nth-child(odd) {
   border-left: 4px solid var(--naslov);
 }
 
-/* ugradjeni sadrzaj na kontakt stranici*/
+/* ugradjeni sadrzaj*/
 iframe {
   max-width: 100%;
   display: block;
