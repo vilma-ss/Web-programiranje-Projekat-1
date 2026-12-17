@@ -300,6 +300,7 @@ fieldset {
   border: 1px solid var(--naslov);
 }
 
+/*boje pri hoveru nad preuzimanju*/
 .preuzimanje:hover {
   background-color: var(--kartica);
   color: var(--naslov);
@@ -309,8 +310,8 @@ fieldset {
 .trailer {
   border-radius: 20px;
   width: 100%;
+  max-width: 800px;
   aspect-ratio: 16/9;
   border: none;
   margin: 10px auto;
-  align-items: center;
 }
