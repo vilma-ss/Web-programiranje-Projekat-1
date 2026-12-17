@@ -34,7 +34,8 @@ header {
   padding: 16px 20px;
   flex-wrap: wrap;
   background-color: var(--kartica);
-
+  justify-content: center;
+  text-align: center;
   box-shadow: 0px 2px 8px var(--sjena);
 }
 header h1 {
@@ -350,6 +351,8 @@ fieldset {
   header {
     position: sticky;
     top: 0;
+    justify-content: space-between;
+    text-align: left;
   }
   header h1 {
     font-size: 2rem;
