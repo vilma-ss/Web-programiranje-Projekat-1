@@ -47,6 +47,9 @@ h1,
 h2 {
   color: var(--naslov);
 }
+a {
+  color: var(--naslov);
+}
 
 /*footer element*/
 footer {
@@ -136,6 +139,10 @@ button:focus {
   font-size: 1.2rem;
 }
 
+.datum {
+  font-size: 0.8rem;
+  color: var(--naslov);
+}
 /*objave na blogu kao kartice*/
 article {
   background-color: var(--kartica);
@@ -152,6 +159,8 @@ article:nth-child(odd) {
 /* embedded mapa*/
 iframe {
   max-width: 100%;
+  display: block;
+  margin: 0 auto;
 }
 
 /*selektor sa dvije klase bez razmaka - istaknuta kartica u galeriji*/
@@ -163,13 +172,14 @@ iframe {
 .pocetna-slika {
   max-width: 200px;
   border-radius: 50px;
+  box-shadow: 0px 4px 12px var(--sjena);
 }
 
 /*uredjivanje index pocetnog dijela*/
 .o-meni {
   display: flex;
   gap: 20px;
-  align-items: flex-start;
+  align-items: center;
   flex-wrap: wrap;
 }
 
@@ -234,8 +244,20 @@ fieldset {
 /*2. dodatak, download, stilski uradjen*/
 .preuzimanje {
   color: var(--tekst);
+  background-color: var(--akcent);
   padding: 5px;
   display: flex;
   align-items: center;
   min-height: 44px;
+  border-radius: 10px;
+  /* text-decoration: none; */
+  display: inline-flex;
+  border: 1px solid var(--naslov);
+}
+
+.trailer {
+  border-radius: 20px;
+  padding: 20px;
+  width: 100%;
+  aspect-ratio: 16/9;
 }
