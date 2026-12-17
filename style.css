@@ -1,9 +1,8 @@
-/* pravilo za sve elemente, da velicine ostanu onolike kolike pisu */
 * {
   box-sizing: border-box;
 }
 
-/* varijable boja na korijenskom elementu, tj na root */
+/* */
 :root {
   --pozadina: #f6f3fb;
   --kartica: #e6def3;
@@ -11,6 +10,9 @@
   --naslov: #4b3a78;
   --tekst: #2e2838;
   --sjena: #2e283873;
+}
+html {
+  scroll-behavior: smooth;
 }
 
 /* body element, roditelj za header, main i footer, raspored (mreza) cijele stranice */
@@ -74,7 +76,7 @@ footer {
   padding: 10px;
   background-color: var(--kartica);
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
   align-items: center;
   flex-wrap: wrap;
   gap: 20px;
@@ -167,6 +169,7 @@ button:focus {
   padding: 10px;
   border-radius: 10px;
   margin: 5px;
+  transition: box-shadow 0.3s;
 }
 /*naslovi kartica u galeriji */
 .kartica h2 {
@@ -314,6 +317,10 @@ fieldset {
 /* 1. dodatak: hover nad karticama u galeriji */
 .kartica:hover {
   box-shadow: 0px 4px 12px var(--sjena);
+  transform: translateY(-4px);
+  transition:
+    box-shadow 0.3s,
+    transform 0.3s;
 }
 
 /*4. dodatak, download, stilski uradjen*/
@@ -357,5 +364,11 @@ fieldset {
   }
   nav a {
     font-size: 1rem;
+  }
+  h2 {
+    font-size: 1.5rem;
+  }
+  footer {
+    justify-content: space-between;
   }
 }
