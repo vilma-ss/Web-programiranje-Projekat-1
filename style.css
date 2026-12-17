@@ -261,3 +261,19 @@ fieldset {
   width: 100%;
   aspect-ratio: 16/9;
 }
+
+.naslov-mape {
+  text-align: center;
+}
+
+.mreze {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.naslov-kontakt {
+  font-size: 1.5rem;
+}
