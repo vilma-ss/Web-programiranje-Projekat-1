@@ -89,7 +89,7 @@ nav a {
 
 /* stanje hover nad linkovima */
 a:hover {
-  color: var(--naslov);
+  color: var(--akcent);
 }
 
 /*stanje focus nad linkovima  */
@@ -173,6 +173,7 @@ iframe {
   max-width: 200px;
   border-radius: 50px;
   box-shadow: 0px 4px 12px var(--sjena);
+  margin-right: 10px;
 }
 
 /*uredjivanje index pocetnog dijela*/
@@ -192,6 +193,8 @@ iframe {
 /*smanjena slova radi manjeg prozora*/
 table {
   font-size: 0.85rem;
+  width: 100%;
+  border-collapse: collapse;
 }
 
 /*razmaci u tabeli, boja za ukras*/
@@ -199,16 +202,20 @@ th,
 td {
   padding: 6px;
   border-bottom: 2px solid var(--akcent);
+  text-align: left;
 }
 
 /*naslovi u tabeli istaknuti bojom*/
-th {
-  background-color: var(--kartica);
+thead th {
+  background-color: var(--akcent);
 }
 
 /*labela svakog inputa zauzima svoj red*/
 form label {
   display: block;
+}
+tbody tr:nth-child(even) {
+  background-color: var(--kartica);
 }
 
 /*inputi lijepo formatirani*/
@@ -229,6 +236,7 @@ form button {
   min-height: 44px;
   background-color: var(--akcent);
   border-radius: 10px;
+  font: inherit;
 }
 fieldset {
   border: 1px solid var(--naslov);
@@ -246,20 +254,19 @@ fieldset {
   color: var(--tekst);
   background-color: var(--akcent);
   padding: 5px;
-  display: flex;
   align-items: center;
   min-height: 44px;
   border-radius: 10px;
-  /* text-decoration: none; */
+  text-decoration: none;
   display: inline-flex;
   border: 1px solid var(--naslov);
 }
 
 .trailer {
   border-radius: 20px;
-  padding: 20px;
   width: 100%;
   aspect-ratio: 16/9;
+  border: none;
 }
 
 .naslov-mape {
