@@ -218,7 +218,7 @@ tbody tr:nth-child(even) {
   background-color: var(--kartica);
 }
 
-/*inputi lijepo formatirani*/
+/*inputi formatirani*/
 form textarea,
 form input,
 form select {
@@ -241,6 +241,7 @@ form button {
 fieldset {
   border: 1px solid var(--naslov);
   border-radius: 10px;
+  margin-bottom: 20px;
 }
 
 /* dodaci */
@@ -277,16 +278,10 @@ fieldset {
   list-style: none;
   padding: 0;
   display: flex;
-  gap: 10px;
+  gap: 20px;
   flex-wrap: wrap;
 }
 
-.mreze {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  flex-wrap: wrap;
-}
 .naslov-kontakt {
   font-size: 1.5rem;
 }
