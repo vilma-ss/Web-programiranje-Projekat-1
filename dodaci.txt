@@ -1,5 +1,5 @@
-1. dodatak: box-shadow u galeriji: pri prelasku misa preko kartice ona dobija blagu sivkastu sjenu iza sebe
+1. dodatak: box-shadow u galeriji: pri prelasku miša preko kartice ona dobija blagu sivkastu sjenu iza sebe
 2. dodatak: mailto u footeru odmah otvara e-mail servis s ispunjenim poljem za primaoca 
-3. dodatak: u strukturi blog objave s preporukama filmova koristena je dl,dt,dd struktura koja kontekstno odgovara formatu objave, tj pojam i objasnjenje u paru
-4. dodatak: na stranici index moguce je preuzeti pdf verziju CV-a, koja je cesto opseznija i pokriva sve podatke
-5. dodatak: na svakpj stranici moguce je vratiti se na vrh s dna pomocu a taga 
+3. dodatak: u strukturi blog objave s preporukama filmova korištena je dl,dt,dd struktura koja kontekstno odgovara formatu objave, tj pojam i objašnjenje u paru
+4. dodatak: na stranici index moguće je preuzeti pdf verziju CV-a, koja je često opsežnija i pokriva sve podatke
+5. dodatak: na svakoj stranici moguće je vratiti se na vrh s dna pomoću a taga 
