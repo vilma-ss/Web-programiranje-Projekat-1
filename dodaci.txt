@@ -2,4 +2,4 @@
 2. dodatak: mailto u footeru odmah otvara e-mail servis s ispunjenim poljem za primaoca 
 3. dodatak: u strukturi blog objave s preporukama filmova korištena je dl,dt,dd struktura koja kontekstno odgovara formatu objave, tj pojam i objašnjenje u paru
 4. dodatak: na stranici index moguće je preuzeti pdf verziju CV-a, koja je često opsežnija i pokriva sve podatke
-5. dodatak: na dnu stranice nalazi se dugme vrati se na vrh, koje vraca na vrh stranice jednim klikom
+5. dodatak: na dnu stranice nalazi se link vrati se na vrh, koje vraća na vrh stranice jednim klikom
