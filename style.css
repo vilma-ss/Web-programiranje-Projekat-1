@@ -49,6 +49,8 @@ h1,
 h2 {
   color: var(--naslov);
 }
+
+/*boja linkova opcenito*/
 a {
   color: var(--naslov);
 }
@@ -136,7 +138,7 @@ button:focus {
   border-radius: 10px;
   margin: 5px;
 }
-
+/*naslovi kartica u galeriji */
 .kartica h2 {
   font-size: 1.2rem;
 }
@@ -223,6 +225,8 @@ thead th {
 form label {
   display: block;
 }
+
+/*boja reda tabele se mijenja po parnosti*/
 tbody tr:nth-child(even) {
   background-color: var(--kartica);
 }
