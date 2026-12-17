@@ -221,7 +221,7 @@ form button {
   border-radius: 10px;
 }
 fieldset {
-  border: var(--naslov);
+  border: 1px solid var(--naslov);
   border-radius: 10px;
 }
 
