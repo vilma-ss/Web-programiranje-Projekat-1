@@ -36,6 +36,7 @@ header {
   background-color: var(--kartica);
   position: sticky;
   top: 0;
+  box-shadow: 0px 2px 8px var(--sjena);
 }
 
 /*main element*/
@@ -98,10 +99,15 @@ nav a {
   min-height: 44px;
 }
 
+nav a:hover {
+  background-color: var(--pozadina);
+  border-radius: 10px;
+}
+
 /* oznaka trenutne stranice: razlikovanje od ostalih linkova */
 .trenutna {
-  font-weight: bold;
-  border-bottom: 2px solid var(--tekst);
+  border-radius: 10px;
+  background-color: var(--akcent);
 }
 
 /* stanje hover nad linkovima */
