@@ -282,7 +282,7 @@ fieldset {
   flex-wrap: wrap;
 }
 
-/* --- PREUZMI CV NA INDEXU --- */
+/* --- DUGMAD - PREUZIMANJE CV I LINKOVI NA KONTAKTU --- */
 .dugme {
   color: var(--tekst);
   background-color: var(--akcent);
@@ -292,7 +292,7 @@ fieldset {
   border-radius: 10px;
   text-decoration: none;
   display: inline-flex;
-  border: 1px solid var(--naslov);
+  border: 2px solid var(--naslov);
 }
 
 .dugme:hover {
