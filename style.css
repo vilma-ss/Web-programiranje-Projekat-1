@@ -1,4 +1,4 @@
-/* pravilo za cijele fajlove, da velicine ostanu onolike kolike pisu */
+/* pravilo za sve elemente, da velicine ostanu onolike kolike pisu */
 * {
   box-sizing: border-box;
 }
@@ -98,7 +98,7 @@ a:hover {
 
 /*stanje focus nad linkovima  */
 a:focus {
-  outline: 2px solid var(--akcent);
+  outline: 2px solid var(--naslov);
 }
 
 /* stanje hover nad poljima forme i dugmetom */
@@ -114,7 +114,7 @@ input:focus,
 select:focus,
 textarea:focus,
 button:focus {
-  outline: 2px solid var(--akcent);
+  outline: 2px solid var(--naslov);
 }
 
 /*layout za galeriju*/
@@ -162,7 +162,7 @@ article:nth-child(odd) {
   border-left: 4px solid var(--naslov);
 }
 
-/* embedded mapa na kontakt stranici*/
+/* ugradjeni sadrzaj na kontakt stranici*/
 iframe {
   max-width: 100%;
   display: block;
