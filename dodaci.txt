@@ -1,0 +1,5 @@
+Proizvoljni dodaci stranici za koje smatram da su korisni/doprinose izgledu.
+
+1. dodatak: box-shadow u galeriji: prvi prelasku misa preko kartice ona dobija blagu sivkastu sjenju iza sebe
+2. dodatak: mailto u footeru odmah otvara e-mail servis s ispunjenim poljem za autora 
+3. dodatak: u strukturi blog objave s preporukama filmova koristena je dl,dt,dd struktura koja kontekstno odgovara formatu objave, tj pojam i objasnjenje u paru

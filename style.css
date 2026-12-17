@@ -10,6 +10,7 @@
   --akcent: #87a7b3; /* plava, dugmad, linije, trenutna stranica */
   --naslov: #766161; /* smeđa, naslovi i hover */
   --tekst: #3e3434; /* tamno smeđa, običan tekst */
+  --sjena: #3e343473; /* za dodatak box-shadow*/
 }
 
 /* body element, roditelj za header, main i footer*/
@@ -190,7 +191,7 @@ form label {
   display: block;
 }
 
-/*inputi lijepo fomatirani*/
+/*inputi lijepo formatirani*/
 form textarea,
 form input,
 form select {
@@ -204,4 +205,19 @@ form button {
   display: block;
   min-height: 44px;
   background-color: var(--akcent);
+}
+
+/* dodaci */
+/* 1. dodatak: hover nad karticama u galeriji */
+.kartica:hover {
+  box-shadow: 0px 4px 12px 0px var(--sjena);
+}
+
+/*2. dodatak, download, stilski uradjen*/
+.preuzimanje {
+  color: var(--tekst);
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  min-height: 44px;
 }
