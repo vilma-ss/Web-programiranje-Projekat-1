@@ -319,6 +319,7 @@ fieldset {
 /* 1. dodatak: hover nad karticama u galeriji */
 .kartica:hover {
   box-shadow: 0px 4px 12px var(--sjena);
+  transform: translateY(-4px);
 }
 
 /*4. dodatak, download, stilski uradjen*/
