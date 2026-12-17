@@ -276,10 +276,6 @@ fieldset {
   background-color: var(--kartica);
 }
 
-.naslov-kontakt {
-  font-size: 1.5rem;
-}
-
 .mreze-lista {
   list-style: none;
   padding: 0;
