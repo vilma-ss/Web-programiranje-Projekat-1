@@ -12,7 +12,8 @@
   --tekst: #2e2838;
   --sjena: #2e283873;
 }
-/* body element, roditelj za header, main i footer*/
+
+/* body element, roditelj za header, main i footer, raspored (mreza) cijele stranice */
 body {
   background-color: var(--pozadina);
   color: var(--tekst);
@@ -30,7 +31,7 @@ header {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 16px 24px;
+  padding: 16px 20px;
   flex-wrap: wrap;
   background-color: var(--kartica);
 }
@@ -42,6 +43,7 @@ main {
   max-width: 1000px;
   width: 100%;
 }
+
 /* boja za naslove h1 i h2 */
 h1,
 h2 {
@@ -51,7 +53,7 @@ a {
   color: var(--naslov);
 }
 
-/*footer element*/
+/*footer dio*/
 footer {
   text-align: center;
   padding: 10px;
@@ -139,10 +141,12 @@ button:focus {
   font-size: 1.2rem;
 }
 
+/* datum na objavama bloga druge boje i manjeg fonta*/
 .datum {
   font-size: 0.8rem;
   color: var(--naslov);
 }
+
 /*objave na blogu kao kartice*/
 article {
   background-color: var(--kartica);
@@ -156,11 +160,16 @@ article:nth-child(odd) {
   border-left: 4px solid var(--naslov);
 }
 
-/* embedded mapa*/
+/* embedded mapa na kontakt stranici*/
 iframe {
   max-width: 100%;
   display: block;
   margin: 0 auto;
+}
+
+/*centriran naslov za mapu*/
+.naslov-mape {
+  text-align: center;
 }
 
 /*selektor sa dvije klase bez razmaka - istaknuta kartica u galeriji*/
@@ -190,7 +199,7 @@ iframe {
   min-width: 200px;
 }
 
-/*smanjena slova radi manjeg prozora*/
+/*specifikacije tabele*/
 table {
   font-size: 0.85rem;
   width: 100%;
@@ -238,42 +247,20 @@ form button {
   border-radius: 10px;
   font: inherit;
 }
+
+/*cijeli fieldset formatiran*/
 fieldset {
   border: 1px solid var(--naslov);
   border-radius: 10px;
   margin-bottom: 20px;
 }
 
-/* dodaci */
-/* 1. dodatak: hover nad karticama u galeriji */
-.kartica:hover {
-  box-shadow: 0px 4px 12px var(--sjena);
+/*velicina naslova na kontakt stranici*/
+.naslov-kontakt {
+  font-size: 1.5rem;
 }
 
-/*2. dodatak, download, stilski uradjen*/
-.preuzimanje {
-  color: var(--tekst);
-  background-color: var(--akcent);
-  padding: 5px;
-  align-items: center;
-  min-height: 44px;
-  border-radius: 10px;
-  text-decoration: none;
-  display: inline-flex;
-  border: 1px solid var(--naslov);
-}
-
-.trailer {
-  border-radius: 20px;
-  width: 100%;
-  aspect-ratio: 16/9;
-  border: none;
-}
-
-.naslov-mape {
-  text-align: center;
-}
-
+/*prikaz linkova profila na kontakt stranici*/
 .mreze-lista {
   list-style: none;
   padding: 0;
@@ -282,6 +269,29 @@ fieldset {
   flex-wrap: wrap;
 }
 
-.naslov-kontakt {
-  font-size: 1.5rem;
+/* dodaci */
+/* 1. dodatak: hover nad karticama u galeriji */
+.kartica:hover {
+  box-shadow: 0px 4px 12px var(--sjena);
+}
+
+/*4. dodatak, download, stilski uradjen*/
+.preuzimanje {
+  color: var(--tekst);
+  background-color: var(--akcent);
+  padding: 8px 16px;
+  align-items: center;
+  min-height: 44px;
+  border-radius: 10px;
+  text-decoration: none;
+  display: inline-flex;
+  border: 1px solid var(--naslov);
+}
+
+/*5. dodatak: traileri filmova*/
+.trailer {
+  border-radius: 20px;
+  width: 100%;
+  aspect-ratio: 16/9;
+  border: none;
 }
