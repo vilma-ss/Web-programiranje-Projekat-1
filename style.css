@@ -187,8 +187,8 @@ article {
   background-color: var(--kartica);
   padding: 20px;
   border-radius: 10px;
-  margin-bottom: 30px;
   max-width: 900px;
+  margin: 0 auto 30px;
 }
 
 article:nth-child(odd) {
