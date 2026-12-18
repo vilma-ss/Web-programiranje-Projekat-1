@@ -102,6 +102,7 @@ nav a {
   align-items: center;
   min-height: 44px;
   font-size: 0.8rem;
+  transition: background-color 0.3s;
 }
 
 nav a:hover {
@@ -137,6 +138,7 @@ a:focus {
   width: 100%;
   object-fit: contain;
   aspect-ratio: 4/3;
+  border-radius: 6px;
 }
 
 .kartica {
@@ -186,6 +188,7 @@ article {
   padding: 20px;
   border-radius: 10px;
   margin-bottom: 30px;
+  max-width: 900px;
 }
 
 article:nth-child(odd) {
@@ -306,6 +309,7 @@ fieldset {
   text-decoration: none;
   display: inline-flex;
   border: 2px solid var(--naslov);
+  transition: background-color 0.3s;
 }
 
 .dugme:hover {
