@@ -70,7 +70,6 @@ footer {
   background-color: var(--kartica);
   display: flex;
   justify-content: center;
-  align-items: center;
   flex-wrap: wrap;
   gap: 20px;
   font-size: 0.9rem;
@@ -88,7 +87,6 @@ footer ul {
   padding: 0;
   margin: 0;
   display: flex;
-  align-items: center;
   justify-content: center;
   gap: 6px;
   flex-wrap: wrap;
@@ -102,6 +100,8 @@ nav a {
   align-items: center;
   min-height: 44px;
   font-size: 0.8rem;
+  border-radius: 10px;
+
   transition:
     background-color 0.3s,
     color 0.3s;
@@ -109,11 +109,9 @@ nav a {
 
 nav a:hover {
   background-color: var(--pozadina);
-  border-radius: 10px;
 }
 
 .trenutna {
-  border-radius: 10px;
   background-color: var(--akcent);
 }
 
@@ -305,7 +303,6 @@ fieldset {
   color: var(--tekst);
   background-color: var(--akcent);
   padding: 8px 16px;
-  align-items: center;
   min-height: 44px;
   border-radius: 10px;
   text-decoration: none;
