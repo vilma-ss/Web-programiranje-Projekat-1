@@ -102,7 +102,9 @@ nav a {
   align-items: center;
   min-height: 44px;
   font-size: 0.8rem;
-  transition: background-color 0.3s;
+  transition:
+    background-color 0.3s,
+    color 0.3s;
 }
 
 nav a:hover {
