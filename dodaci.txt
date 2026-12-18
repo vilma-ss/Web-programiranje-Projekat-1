@@ -1,5 +1,5 @@
 1. dodatak: box-shadow, transition i transform u galeriji: pri prelasku miša preko kartice ona dobija blagu sjenu i uzdiže se
-2. dodatak: zaglavlje ima position tipa sticky tako da pri skrolanju ostane na vrhu ekrana, osim za mobilne telefone (zauzima puno prosotra)
+2. dodatak: zaglavlje ima position tipa sticky tako da pri skrolanju ostane na vrhu ekrana, osim za mobilne telefone (zauzima puno prostora)
 3. dodatak: na dnu stranice nalazi se link vrati se na vrh, koji vraća na vrh stranice jednim klikom, uljepšan sa html pravilom za glatko klizanje
-4. dodatak: na stranici index moguće je preuzeti pdf verziju CV-a pomocu atributa download 
-5. dodatak: ::after na istaknutoj kartici koji ističe bitnu karticu galerije pomocu male etikete
+4. dodatak: na stranici index moguće je preuzeti pdf verziju CV-a pomoću atributa download
+5. dodatak: ::after na istaknutoj kartici koji ističe bitnu karticu galerije pomoću male etikete
